@@ -2,7 +2,7 @@
 
 An obsidian-and-crimson ASCII CRT theme for the **Revenge** mobile Discord client (`spec: 2`, Discord 345+ & **Themes Plus** ready), inspired by [liamk900/crimson-eye](https://github.com/liamk900/crimson-eye).
 
-![Crimson Eye Background](assets/background.png)
+![Crimson Eye Animated Background](assets/background.gif)
 
 ## Install URL
 
