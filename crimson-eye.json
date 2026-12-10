@@ -1,7 +1,7 @@
 {
   "name": "Crimson Eye",
   "description": "An obsidian-and-crimson ASCII CRT theme inspired by liamk900/crimson-eye, built for Revenge (Discord 345+ & Themes Plus ready).",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "authors": [
     {
       "name": "7lockk"
@@ -658,14 +658,29 @@
     "version": 0,
     "iconpack": "rosiecord-plumpy",
     "mentionLineColor": "#C41E2B",
+    "unreadBadgeColor": "#C41E2B",
     "icons": {
-      "ic_new_pins": "#E87B75",
-      "StatusOnline": "#5CD6A0",
-      "StatusMobileOnline": "#5CD6A0",
-      "StatusIdle": "#F5C469",
-      "StatusDND": "#E0323F",
-      "StatusStreaming": "#C084FC",
-      "StatusOffline": "#6E5F61"
+      "ic_new_pins": [
+        "#E87B75"
+      ],
+      "StatusOnline": [
+        "#5CD6A0"
+      ],
+      "StatusMobileOnline": [
+        "#5CD6A0"
+      ],
+      "StatusIdle": [
+        "#F5C469"
+      ],
+      "StatusDND": [
+        "#E0323F"
+      ],
+      "StatusStreaming": [
+        "#C084FC"
+      ],
+      "StatusOffline": [
+        "#6E5F61"
+      ]
     }
   },
   "spec": 2
