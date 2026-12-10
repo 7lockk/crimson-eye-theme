@@ -1,6 +1,6 @@
-# Crimson Eye — AMOLED Black & White Theme
+# Crimson Eye — AMOLED Black & Gray Theme
 
-A pure **AMOLED `#000000`** black-and-white monochrome theme with a static **Crimson Eye** ASCII wallpaper (inspired by [liamk900/crimson-eye](https://github.com/liamk900/crimson-eye)), compatible with **Revenge**, **Vendetta**, and **Fifix (Morphe)**.
+A pure **AMOLED `#000000`** black-and-gray monochrome theme with a static **Crimson Eye** ASCII wallpaper (inspired by [liamk900/crimson-eye](https://github.com/liamk900/crimson-eye)), compatible with **Revenge**, **Vendetta**, and **Fifix (Morphe)**.
 
 ![Crimson Eye AMOLED Background](assets/background.png)
 
@@ -28,9 +28,10 @@ https://raw.githubusercontent.com/7lockk/crimson-eye-theme/main/crimson-eye.json
 | Primary / Secondary / AMOLED Base | `#000000` |
 | Cards / Embeds / Chat Input | `#0A0A0A` |
 | Elevated / Floating / Buttons | `#121212` – `#242424` |
-| Primary Text & Headings | `#FFFFFF` / `#F2F2F2` |
-| Secondary Text | `#CCCCCC` |
-| Muted Text | `#8A8A8A` |
+| Headings & Highlights | `#B8B8B8` |
+| Primary Text | `#A6A6A6` |
+| Secondary Text | `#8C8C8C` |
+| Muted Text | `#787878` |
 
 ## Credits
 
